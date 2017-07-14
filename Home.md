@@ -1,12 +1,12 @@
 # One World One Mission
 
+> You are our best friend forever. :heart_eyes: 
+
 Our sole mission is to help you recognize your potential :muscle:  and purpose :musical_note:. We believe that everyone has a gift in himself or herself but are not able to see it. We will help you in every possible way. Just ask us! :heart_eyes: 
 
 Let us know that you would like to join our family and we will add you instantly. One possible way is to tell us through an issue [here]() and adding yourself to the contributor list. You may, also, email us or get in touch at Slack. The list is endless. :rocket: 
 
 # Guidelines
-
-> You are our best friend forever. :heart_eyes: 
 
 The only restriction we impose is that your action or words must not hurt others. We do realize that sometimes one may get hurt unintentionally. It is important to realize that we are **one big family** and at the end of the day, our purpose boils down to making everyone happy. Let us make our Earth :earth_americas: a better place.
 
